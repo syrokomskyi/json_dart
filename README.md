@@ -4,24 +4,24 @@
 ![Supported platforms](https://badgen.net/pub/flutter-platform/json_dart?style=for-the-badge)
 ![Supported SDKs](https://badgen.net/pub/dart-platform/json_dart?style=for-the-badge)
 
-![Cover - JSON Dart](https://raw.githubusercontent.com/signmotion/json_dart/master/images/cover.webp)
+![Cover - JSON Dart](https://raw.githubusercontent.com/syrokomskyi/json_dart/master/images/cover.webp)
 
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Pub Package](https://img.shields.io/pub/v/json_dart.svg?logo=dart&logoColor=00b9fc&color=blue&style=for-the-badge)](https://pub.dartlang.org/packages/json_dart)
-[![Code Size](https://img.shields.io/github/languages/code-size/signmotion/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/json_dart)
+[![Code Size](https://img.shields.io/github/languages/code-size/syrokomskyi/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/json_dart)
 [![Publisher](https://img.shields.io/pub/publisher/json_dart?style=for-the-badge)](https://pub.dev/publishers/syrokomskyi.com)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/signmotion/json_dart/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/signmotion/json_dart/actions)
-[![Pull Requests](https://img.shields.io/github/issues-pr/signmotion/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/json_dart/pulls)
-[![Issues](https://img.shields.io/github/issues/signmotion/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/json_dart/issues)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/syrokomskyi/json_dart/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/json_dart/actions)
+[![Pull Requests](https://img.shields.io/github/issues-pr/syrokomskyi/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/json_dart/pulls)
+[![Issues](https://img.shields.io/github/issues/syrokomskyi/json_dart?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/json_dart/issues)
 [![Pub Score](https://img.shields.io/pub/points/json_dart?logo=dart&logoColor=00b9fc&style=for-the-badge)](https://pub.dev/packages/json_dart/score)
 
-The [well-tested](https://github.com/signmotion/json_dart/tree/master/test) helpers for convenient handling of JSON in Dart. It can blur key/passwords and keep only important fields.
+The [well-tested](https://github.com/syrokomskyi/json_dart/tree/master/test) helpers for convenient handling of JSON in Dart. It can blur key/passwords and keep only important fields.
 Feel free to use it in your awesome project.
 
-[![CodeFactor](https://codefactor.io/repository/github/signmotion/json_dart/badge?style=for-the-badge)](https://codefactor.io/repository/github/signmotion/json_dart)
+[![CodeFactor](https://codefactor.io/repository/github/syrokomskyi/json_dart/badge?style=for-the-badge)](https://codefactor.io/repository/github/syrokomskyi/json_dart)
 
-Share some ❤️ and star repo to support the [JSON Dart](https://github.com/signmotion/json_dart).
+Share some ❤️ and star repo to support the [JSON Dart](https://github.com/syrokomskyi/json_dart).
 
 _If you write an article about **JsonDart** or any of [these](https://pub.dev/packages?q=publisher%3Asyrokomskyi.com&sort=updated) packages, let me know and I'll post the URL of the article in the **README**_ 🤝
 
@@ -65,7 +65,7 @@ Look at [changelog](https://pub.dev/packages/json_dart/changelog).
 
 ## 👋 Welcome
 
-If you encounter any problems, feel free to [open an issue](https://github.com/signmotion/json_dart/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/signmotion/json_dart/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
+If you encounter any problems, feel free to [open an issue](https://github.com/syrokomskyi/json_dart/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/syrokomskyi/json_dart/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
 
 Contributions are what make the open-source community such a great place to learn, create, take a new skills, and be inspired.
 
@@ -77,7 +77,7 @@ If this is your first contribution, I'll leave you with some of the best links I
 - [CodeTriangle](https://codetriage.com). Free community tools for contributing to Open Source projects.
 
 The package **JsonDart** is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/signmotion/json_dart). Feel free to report issues
+[GitHub](https://github.com/syrokomskyi/json_dart). Feel free to report issues
 or create a pull-request there.
 
 General questions are best asked on
@@ -106,4 +106,4 @@ Ready [for 🪙](https://webduet.de "The Modern Planet-Scale Site for Your Ambit
 
 Created [with ❤️](https://syrokomskyi.com "Andrii Syrokomskyi")
 
-[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/signmotion/fresher "Keeps Projects Up to Date")
+[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/syrokomskyi/fresher "Keeps Projects Up to Date")
