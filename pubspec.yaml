@@ -1,8 +1,9 @@
 name: json_dart
 description: >-
-  The well-tested helpers for convenient work with JSON types.
-  It can blur key fields and keep only important fields.
-repository: https://github.com/signmotion/json_dart
+  Extension methods for handling JSON in Dart: pretty-print objects,
+  decode strings into typed maps and lists, blur secret fields,
+  and drop insignificant fields.
+repository: https://github.com/syrokomskyi/json_dart
 topics:
   - json
   - helper
