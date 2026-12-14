@@ -4,6 +4,7 @@ All notable changes to the project `JsonDart` will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
 ## 0.1.5
+- Deleted the vacuous `json_string_test` placeholder; the real coverage lives in `object_test` and `json_map_test`.
 
 - Provided a link to [webduet.de](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions") into `README`.
 - Enhanced [Fresher's badge](https://github.com/signmotion/fresher).
