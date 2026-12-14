@@ -1,7 +1,15 @@
-[warpgogol®](https://warpgogol.com) · open engineering
+[warpgogol®](https://warpgogol.com) ![](https://raw.githubusercontent.com/syrokomskyi/json_dart/master/images/warpgogol-mark.png) open engineering
 
 Extension methods for handling JSON in Dart: pretty-print objects, decode strings into typed maps and lists, blur secret fields, and drop insignificant fields.
 
+
+API fingerprint:
+
+```dart
+final json = {'answer': 42}.sjson;
+final map = '{"answer": 42}'.jsonMap;
+final safe = {'api_key': 'secret'}.blured();
+```
 
 [![Pub version](https://img.shields.io/pub/v/json_dart.svg)](https://pub.dev/packages/json_dart)
 [![CI](https://github.com/syrokomskyi/json_dart/actions/workflows/dart-ci.yml/badge.svg)](https://github.com/syrokomskyi/json_dart/actions/workflows/dart-ci.yml)
@@ -11,17 +19,29 @@ Extension methods for handling JSON in Dart: pretty-print objects, decode string
 
 ## Quick start
 
-### AI-agent-assisted use
+### For coding agents
 
-Copy one of these prompts into your coding agent. Each prompt is a single line in the source; the page wraps it visually, and copying still yields the complete prompt.
+Copy a task into your coding agent.
 
-**Integrate the package into your project:**
+**Integrate the package:**
 
-> Add the Dart package `json_dart` to this project. Use `package:json_dart/json_dart.dart` and the package's extension methods instead of handwritten JSON encoding and decoding glue. Create a minimal working example and make any required `pubspec.yaml` changes.
+```text
+Add the Dart package `json_dart` to this project.
+
+Inspect the installed package version and public API. Use `package:json_dart/json_dart.dart` and the package's extension methods instead of handwritten JSON encoding and decoding glue while preserving existing behavior. Handle relevant failures and resource ownership. Add a minimal working example and relevant tests.
+
+Run static analysis and tests. Report the package version, changed files, and verification results.
+```
 
 **Sanitize a configuration map before logging it:**
 
-> Sanitize a configuration JSON map with `json_dart` before logging it in a Dart command-line application. Blur the values of fields whose keys contain secret-like fragments with `blured`, drop insignificant fields with `jsonWithSignificantFields`, print the result through `sjsonInLine`, and make any required project changes.
+```text
+Sanitize a configuration JSON map with `json_dart` before logging it in a Dart command-line application.
+
+Blur the values of fields whose keys contain secret-like fragments with `blured`, drop insignificant fields with `jsonWithSignificantFields`, and print the result through `sjsonInLine`.
+
+Inspect the installed package version and public API before changing code. Preserve existing behavior, handle relevant failures and resource ownership, and make any required project changes. Keep the implementation self-contained, add or update a minimal working example and relevant tests, then run static analysis and tests. Report the package version, changed files, and verification results.
+```
 
 ### Deterministic setup
 
@@ -135,7 +155,7 @@ The removal follows the proto3 default-value rules and recurses into nested maps
 
 Use the capability map for the complete API surface. Generated API documentation gives member-level signatures.
 
-## Platform notes and limitations
+## Contracts and limitations
 
 The package is pure Dart and runs wherever the Dart SDK runs.
 
@@ -146,6 +166,8 @@ Encoding of types without a JSON representation falls back to `toString()`. Pass
 ## Verification
 
 CI runs on Dart stable on Ubuntu. The workflow checks formatting, runs static analysis, and executes unit tests.
+
+The workflow does not measure coverage, test the lower Dart SDK bound, or run matrix builds across operating systems.
 
 See [Dart CI](https://github.com/syrokomskyi/json_dart/actions/workflows/dart-ci.yml) and the [test suite](https://github.com/syrokomskyi/json_dart/tree/master/test).
 
@@ -164,10 +186,10 @@ This package is distributed under the [MIT License](https://github.com/syrokomsk
 Originally created by Andrii Syrokomskyi.
 Maintained by Warpgogol as part of Warpgogol Open Engineering.
 
-[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/syrokomskyi/fresher "Keeps Projects Up to Date")
+Maintained using [fresher](https://github.com/syrokomskyi/fresher).
 
 **Small tools. Serious engineering.**
 
 Read the source. Run the tests. Decide for yourself.
 
-[warpgogol®](https://warpgogol.com) · open engineering
+[warpgogol®](https://warpgogol.com) ![](https://raw.githubusercontent.com/syrokomskyi/json_dart/master/images/warpgogol-mark.png) open engineering
