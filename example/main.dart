@@ -3,10 +3,10 @@
 import 'package:json_dart/json_dart.dart';
 
 void main() {
-  // bluring a key
+  // blurring a key
   print({'api_key': '12345-my-key-value'}.blured());
 
-  // keepeing significant fields only
+  // keeping significant fields only
   print(<String, dynamic>{
     // null
     'null': null,

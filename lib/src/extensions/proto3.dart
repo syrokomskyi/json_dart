@@ -20,7 +20,7 @@ extension JsonCleanProto3Ext on JsonMap {
                 orElse: () => '',
               )
               .isNotEmpty) {
-            r = v.replaceAll(RegExp(r'.'), replacer);
+            r = v.replaceAll(RegExp(r'[\s\S]'), replacer);
           }
         }
 
@@ -44,5 +44,5 @@ extension JsonCleanProto3Ext on JsonMap {
         (v is Set && v.isEmpty) ||
         false);
 
-  String get sJsonWithSignificantFields => '$jsonWithSignificantFields';
+  String get sJsonWithSignificantFields => jsonWithSignificantFields.sjson;
 }

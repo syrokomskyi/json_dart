@@ -82,7 +82,7 @@ The package extends `Object`, `String`, `Vector2`, and the JSON typedefs `JsonMa
 | `String` | `sjsonWithoutWrappers` | getter | Strips the outermost wrapper and the common indentation of a JSON string. |
 | `JsonMap` | `blured()` | method | Returns a copy with string values masked when the key contains a secret-like fragment. |
 | `JsonMap` | `jsonWithSignificantFields` | getter | Returns a copy without proto3-style default values; recurses into nested maps. |
-| `JsonMap` | `sJsonWithSignificantFields` | getter | String form of `jsonWithSignificantFields`. |
+| `JsonMap` | `sJsonWithSignificantFields` | getter | JSON-encoded string form of `jsonWithSignificantFields`. |
 | `JsonMap` | `sjsonWithoutWrappers` | getter | Convenience shortcut through the string form. |
 | `JsonList` | `sjsonWithoutWrappers` | getter | Convenience shortcut through the string form. |
 | `Vector2` | `json` | getter | Encodes the vector as a `[x, y]` list. |
@@ -151,7 +151,7 @@ print(json.jsonWithSignificantFields);
 {ok: true}
 ```
 
-The removal follows the proto3 default-value rules and recurses into nested maps. Use `sJsonWithSignificantFields` for the string form.
+The removal follows the proto3 default-value rules and recurses into nested maps. Use `sJsonWithSignificantFields` for the JSON-encoded string form.
 
 Use the capability map for the complete API surface. Generated API documentation gives member-level signatures.
 
@@ -162,6 +162,8 @@ The package is pure Dart and runs wherever the Dart SDK runs.
 `blured` matches keys by substring, so a key like `monkey` matches the fragment `key`; pass explicit `nameContains` fragments when your schema needs narrower matching. Masking applies to string values at the top level of the map — nested maps are not recursed.
 
 Encoding of types without a JSON representation falls back to `toString()`. Pass a custom `toEncodable` to `jsonEncoder` when your model types need their own encoding.
+
+`sjsonWithoutWrappers` expects a matching outer object, array, or string wrapper after edge whitespace is trimmed; malformed or unclosed wrappers throw `FormatException`.
 
 ## Verification
 

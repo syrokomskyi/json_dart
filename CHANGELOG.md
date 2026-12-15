@@ -3,6 +3,13 @@
 All notable changes to the project `JsonDart` will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## Unreleased
+
+- Fixed `sjsonWithoutWrappers` for edge-whitespace-padded input and made malformed/unclosed wrappers throw `FormatException` instead of returning truncated text or incidental range errors.
+- Made `sJsonWithSignificantFields` return parseable JSON instead of Dart `Map.toString()` text.
+- Masked newline characters in secret values processed by `blured`.
+- Added regression coverage for typed decoding, wrapper edges and malformed input, parseable significant-field JSON, and newline masking; corrected example comments.
+
 ## 0.1.5
 - Deleted the vacuous `json_string_test` placeholder; the real coverage lives in `object_test` and `json_map_test`.
 

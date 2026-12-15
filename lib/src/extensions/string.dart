@@ -28,10 +28,29 @@ extension JsonStringExt on String {
 
   /// [beginWrapper] The first symbol of wrapped string.
   String _sjsonWithoutWrappers(String beginWrapper) {
-    assert(beginWrapper.isNotEmpty, 'Wrapper should be defined.');
+    if (beginWrapper.isEmpty) {
+      throw ArgumentError.value(
+          beginWrapper, 'beginWrapper', 'Must not be empty.');
+    }
 
-    var s = replaceFirst(beginWrapper, '');
-    s = s.substring(0, s.length - beginWrapper.length);
+    final endWrapper = beginWrapper == '{'
+        ? '}'
+        : beginWrapper == '['
+            ? ']'
+            : beginWrapper;
+    final source = trim();
+    final minimumLength = beginWrapper.length + endWrapper.length;
+    if (source.length < minimumLength || !source.endsWith(endWrapper)) {
+      throw FormatException(
+        'Missing closing wrapper `$endWrapper`.',
+        this,
+      );
+    }
+
+    final s = source.substring(
+      beginWrapper.length,
+      source.length - endWrapper.length,
+    );
     final lines = const convert.LineSplitter().convert(s);
     var r = lines;
     if (lines.length >= 2) {

@@ -101,6 +101,21 @@ void main() {
     expect('"\n\n"'.sjsonWithoutWrappers, '');
   });
 
+  test('sjsonWithoutWrappers strips edge whitespace before wrappers', () {
+    expect('  [10,11]  '.sjsonWithoutWrappers, '10,11');
+    expect(' { "a": 1 } '.sjsonWithoutWrappers, '"a": 1');
+  });
+
+  test('sjsonWithoutWrappers rejects malformed wrappers', () {
+    expect(() => '[10,11'.sjsonWithoutWrappers, throwsFormatException);
+    expect(() => '['.sjsonWithoutWrappers, throwsFormatException);
+  });
+
+  test('jsonMap and jsonList decode typed JSON values', () {
+    expect('{"answer": 42}'.jsonMap, <String, dynamic>{'answer': 42});
+    expect('[1, 2, 3]'.jsonList, <dynamic>[1, 2, 3]);
+  });
+
   test('sjsonWithoutWrappers bool', () {
     expect('true'.sjsonWithoutWrappers, 'true');
     expect('false'.sjsonWithoutWrappers, 'false');

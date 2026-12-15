@@ -17,6 +17,20 @@ void main() {
     expect({'my_field': 'abc  '}.blured(), {'my_field': 'abc  '});
   });
 
+  test('blured masks newline characters', () {
+    expect({'secret': 'a\nb'}.blured(), {'secret': '***'});
+  });
+
+  test('sJsonWithSignificantFields returns parseable JSON', () {
+    final sjson = <String, dynamic>{
+      'ok': true,
+      'zero': 0,
+    }.sJsonWithSignificantFields;
+
+    expect(sjson, '{\n  "ok": true\n}');
+    expect(sjson.jsonMap, <String, dynamic>{'ok': true});
+  });
+
   test('jsonWithSignificantFields', () {
     const json = <String, dynamic>{
       // null
