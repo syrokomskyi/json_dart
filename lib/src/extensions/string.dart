@@ -30,21 +30,21 @@ extension JsonStringExt on String {
   String _sjsonWithoutWrappers(String beginWrapper) {
     if (beginWrapper.isEmpty) {
       throw ArgumentError.value(
-          beginWrapper, 'beginWrapper', 'Must not be empty.');
+        beginWrapper,
+        'beginWrapper',
+        'Must not be empty.',
+      );
     }
 
     final endWrapper = beginWrapper == '{'
         ? '}'
         : beginWrapper == '['
-            ? ']'
-            : beginWrapper;
+        ? ']'
+        : beginWrapper;
     final source = trim();
     final minimumLength = beginWrapper.length + endWrapper.length;
     if (source.length < minimumLength || !source.endsWith(endWrapper)) {
-      throw FormatException(
-        'Missing closing wrapper `$endWrapper`.',
-        this,
-      );
+      throw FormatException('Missing closing wrapper `$endWrapper`.', this);
     }
 
     final s = source.substring(
@@ -58,9 +58,11 @@ extension JsonStringExt on String {
       final leadingSpaces = lines[1].length - lines[1].trimLeft().length;
       if (leadingSpaces > 0) {
         r = lines
-            .map((line) => line.length < leadingSpaces
-                ? line
-                : line.substring(leadingSpaces))
+            .map(
+              (line) => line.length < leadingSpaces
+                  ? line
+                  : line.substring(leadingSpaces),
+            )
             .toList();
       }
     }

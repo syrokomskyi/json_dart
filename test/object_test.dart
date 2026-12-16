@@ -59,37 +59,33 @@ void main() {
   });
 
   test('sjsonWithoutWrappers array with null object', () {
-    expect(
-      [null, 12].sjsonWithoutWrappers,
-      'null,\n12',
-    );
+    expect([null, 12].sjsonWithoutWrappers, 'null,\n12');
   });
 
   test('sjsonInLineWithoutWrappers array with null object', () {
-    expect(
-      [null, 12].sjsonInLineWithoutWrappers,
-      'null,12',
-    );
+    expect([null, 12].sjsonInLineWithoutWrappers, 'null,12');
   });
 
   test('sjsonWithoutWrappers object', () {
     expect({'t': 1}.sjsonWithoutWrappers, '"t": 1');
     expect({'a': 1, 'b': 2}.sjsonWithoutWrappers, '"a": 1,\n"b": 2');
     expect(
-        {
-          'o': {'u': 1}
-        }.sjsonWithoutWrappers,
-        '"o": {\n  "u": 1\n}');
+      {
+        'o': {'u': 1},
+      }.sjsonWithoutWrappers,
+      '"o": {\n  "u": 1\n}',
+    );
   });
 
   test('sjsonInLineWithoutWrappers object', () {
     expect({'t': 1}.sjsonInLineWithoutWrappers, '"t":1');
     expect({'a': 1, 'b': 2}.sjsonInLineWithoutWrappers, '"a":1,"b":2');
     expect(
-        {
-          'o': {'u': 1}
-        }.sjsonInLineWithoutWrappers,
-        '"o":{"u":1}');
+      {
+        'o': {'u': 1},
+      }.sjsonInLineWithoutWrappers,
+      '"o":{"u":1}',
+    );
   });
 
   test('sjsonWithoutWrappers string', () {
