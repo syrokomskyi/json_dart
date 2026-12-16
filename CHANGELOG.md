@@ -1,47 +1,71 @@
 # Changelog
 
-All notable changes to the project `JsonDart` will be documented in this file.
-See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+All notable changes to this project are documented here. Entries are grouped by type; repetitive documentation, CI, and dependency-only maintenance is summarized.
 
 ## Unreleased
 
-- Fixed `sjsonWithoutWrappers` for edge-whitespace-padded input and made malformed/unclosed wrappers throw `FormatException` instead of returning truncated text or incidental range errors.
-- Made `sJsonWithSignificantFields` return parseable JSON instead of Dart `Map.toString()` text.
-- Masked newline characters in secret values processed by `blured`.
-- Added regression coverage for typed decoding, wrapper edges and malformed input, parseable significant-field JSON, and newline masking; corrected example comments.
+## 1.0.0
+
+### Changed
+
+- Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
+
+### Security
+
+- Newline characters in secret values processed by `blured` are now masked.
+
+### Fixed
+
+- `sjsonWithoutWrappers` now handles edge-whitespace-padded input correctly.
+- Malformed or unclosed wrappers now throw `FormatException` instead of returning truncated text or incidental range errors.
+- `sJsonWithSignificantFields` now returns parseable JSON instead of Dart `Map.toString()` text.
+- Added regression coverage for typed decoding, wrapper edges, malformed input, parseable significant-field JSON, and newline masking.
+- Corrected example comments.
 
 ## 0.1.5
-- Deleted the vacuous `json_string_test` placeholder; the real coverage lives in `object_test` and `json_map_test`.
 
-- Provided a link to [webduet.de](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions") into `README`.
-- Enhanced [Fresher's badge](https://github.com/signmotion/fresher).
-- Upgraded dependencies.
+### Docs
+
+- Added the webduet.de link and refreshed the Fresher badge.
+
+### CI/Infra
+
+- Deleted the vacuous placeholder test and upgraded dependencies.
 
 ## 0.1.4
 
-- Changed the style for shields in `README`.
-- Added a link to [Awesome Flutter](https://github.com/Solido/awesome-flutter) in `example/README`.
-- Stabilized CI for tests.
-- Excluded some folders from the analysis.
-- Updated cover.
+### Docs
+
+- Updated shields, cover art, and the example README.
+
+### CI/Infra
+
+- Stabilized CI test execution and narrowed analysis exclusions.
 
 ## 0.1.3
 
-- Enhanced `README`: added an opening speech in Welcome section, What's New section, shorted sentences, added a link to [CodeTriangle](https://codetriage.com), replaced badges with supported platforms to <https://badgen.net/pub>, etc.
+### Docs
+
+- Iterated on README presentation and platform metadata.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.2
 
-- Added a help for first-time contributor in `README`.
-- Provided supported platforms.
-- Included a link to tests and more badges from `README`.
-- Updated description.
+### Docs
+
+- Added first-time-contributor guidance, supported platforms, test links, badges, and an updated description.
 
 ## 0.1.1
 
-- Added CI.
-- Provided badges to `README`.
+### CI/Infra
+
+- Added CI and README badges.
 
 ## 0.1.0
+
+### Added
 
 - Initial release.
